@@ -1,0 +1,131 @@
+body {
+    background-color: #f0f0f0;
+    font-family: sans-serif;
+    text-align: center;
+  }
+  
+  .hangman-figure {
+    margin: 20px;
+  }
+  
+  .word-display {
+    font-size: 2rem;
+    margin: 20px;
+  }
+  
+  .keyboard button {
+    margin: 5px;
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
+  
+  .hangman-container {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .gallows {
+    position: relative;
+    height: 200px;
+    width: 120px;
+    margin: 0 auto;
+  }
+  
+  .pole-vertical {
+    height: 180px;
+    width: 10px;
+    background: #000;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+  
+  .pole-horizontal {
+    height: 10px;
+    width: 100px;
+    background: #000;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .rope {
+    height: 30px;
+    width: 2px;
+    background: #000;
+    position: absolute;
+    top: 10px;
+    left: 100px;
+  }
+  
+  /* Corpul spânzuratului */
+  
+  .head {
+    width: 30px;
+    height: 30px;
+    border: 3px solid black;
+    border-radius: 50%;
+    position: absolute;
+    top: 40px;
+    left: 85px;
+  }
+  
+  .body {
+    width: 3px;
+    height: 50px;
+    background: black;
+    position: absolute;
+    top: 70px;
+    left: 99px;
+  }
+  
+  .left-arm {
+    width: 3px;
+    height: 30px;
+    background: black;
+    position: absolute;
+    top: 75px;
+    left: 80px;
+    transform: rotate(45deg);
+    transform-origin: top;
+  }
+  
+  .right-arm {
+    width: 3px;
+    height: 30px;
+    background: black;
+    position: absolute;
+    top: 75px;
+    left: 100px;
+    transform: rotate(-45deg);
+    transform-origin: top;
+  }
+  
+  .left-leg {
+    width: 3px;
+    height: 30px;
+    background: black;
+    position: absolute;
+    top: 120px;
+    left: 85px;
+    transform: rotate(45deg);
+    transform-origin: top;
+  }
+  
+  .right-leg {
+    width: 3px;
+    height: 30px;
+    background: black;
+    position: absolute;
+    top: 120px;
+    left: 100px;
+    transform: rotate(-45deg);
+    transform-origin: top;
+  }
+  
+  .difficulty-selector {
+    margin: 20px;
+    font-size: 1.2rem;
+  }
+  
